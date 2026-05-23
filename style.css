@@ -1,0 +1,302 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img{
+    max-width: 100%;
+    display: block;
+}
+
+button{
+    border: none;
+    outline: none;
+    font: inherit;
+    cursor: pointer;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+
+body{
+    font-family: "Bai Jamjuree", sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--grayish-blue);
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3{
+    color: var(--dark-grayish-blue);
+    font-weight: 600;
+}
+
+p{
+    max-width: 650px;
+    margin-inline: auto;
+}
+
+
+.section-intro{
+    text-align: center;
+    margin-bottom: 5rem;
+}
+
+.section-intro h1{
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.section-intro h2{
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+.cta-buttons{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn{
+    padding: 1rem 2rem;
+    border-radius: 999px;
+    color: var(--white);
+    font-weight: 600;
+    transition: 0.3s ease;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.btn:hover{
+    opacity: 0.85;
+    transform: translateY(-3px);
+}
+
+.btn-ios{
+    background-color: var(--strong-cyan);
+}
+
+.btn-mac{
+    background-color: var(--light-blue);
+}
+
+.hero{
+    position: relative;
+    padding: 8rem 1.5rem 5rem;
+    text-align: center;
+}
+
+.behind{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: auto;
+    z-index: -1;
+}
+
+.logo{
+    margin-inline: auto;
+    margin-bottom: 3rem;
+}
+
+.hero p{
+    margin-bottom: 2.5rem;
+}
+
+main section{
+    padding: 5rem 1.5rem;
+}
+
+
+.features-grid{
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    align-items: center;
+    gap: 5rem;
+}
+
+.feature-image-wrapper img{
+    width: 100%;
+}
+
+.feature-items{
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.item h3{
+    margin-bottom: 0.5rem;
+}
+
+.access-section{
+    text-align: center;
+}
+
+.devices-image-wrapper{
+    margin-top: 4rem;
+    display: flex;
+    justify-content: center;
+}
+
+.workflow-section{
+    text-align: center;
+}
+
+.tools-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 4rem;
+}
+
+.card{
+    padding: 1rem;
+}
+
+.card img{
+    margin-inline: auto;
+    margin-bottom: 2rem;
+}
+
+.card h3{
+    margin-bottom: 1rem;
+}
+
+.partners-section{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    align-items: center;
+    gap: 3rem;
+    padding: 4rem 1.5rem;
+}
+
+.partners-section img{
+    margin-inline: auto;
+}
+
+.bottom-cta{
+    text-align: center;
+}
+
+.bottom-cta p{
+    margin-bottom: 2.5rem;
+}
+
+.footer-main{
+    background-color: #f5f6f8;
+    padding: 3rem 1.5rem 2rem;
+}
+
+.footer-container{
+    max-width: 1200px;
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.logo-footer{
+    width: 60px;
+}
+
+.footer-links{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem 4rem;
+    flex: 1;
+}
+
+.footer-links a{
+    color: var(--dark-grayish-blue);
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover{
+    color: var(--strong-cyan);
+}
+
+.social-icons{
+    display: flex;
+    gap: 1.5rem;
+}
+
+.social-icons a{
+    transition: 0.3s ease;
+}
+
+.social-icons a:hover{
+    transform: translateY(-3px);
+}
+
+.attribution{
+    margin-top: 3rem;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.attribution a{
+    color: var(--strong-cyan);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px){
+
+    .features-grid{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .tools-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .partners-section{
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links{
+        grid-template-columns: 1fr;
+    }
+
+    .section-intro h1{
+        font-size: 2.3rem;
+    }
+
+    .section-intro h2{
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 500px){
+
+    .cta-buttons{
+        flex-direction: column;
+    }
+
+    .btn{
+        width: 100%;
+    }
+
+    .hero{
+        padding-top: 6rem;
+    }
+}
